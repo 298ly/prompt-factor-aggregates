@@ -1,0 +1,26 @@
+unit_id,dataset,model,score_type,item_count
+U01,BBH,Claude Sonnet 4.6,binary_accuracy,575
+U02,BBH,DeepSeek Pro,binary_accuracy,575
+U03,BBH,Qwen3.7 Plus,binary_accuracy,575
+U04,CommonsenseQA,Claude Sonnet 4.6,binary_accuracy,300
+U05,CommonsenseQA,DeepSeek Pro,binary_accuracy,300
+U06,CommonsenseQA,Qwen3.7 Plus,binary_accuracy,300
+U07,DROP,Claude Sonnet 4.6,drop_f1,1000
+U08,DROP,DeepSeek Pro,drop_f1,1000
+U09,DROP,Qwen3.7 Plus,drop_f1,1000
+U10,GPQA Diamond,Claude Sonnet 4.6,binary_accuracy,195
+U11,GPQA Diamond,DeepSeek Pro,binary_accuracy,195
+U12,GPQA Diamond,Qwen3.7 Plus,binary_accuracy,195
+U13,MATH-500,Claude Sonnet 4.6,binary_accuracy,497
+U14,MATH-500,DeepSeek Pro,binary_accuracy,497
+U15,MATH-500,Qwen3.7 Plus,binary_accuracy,497
+U16,MMLU-Pro,Claude Sonnet 4.6,binary_accuracy,600
+U17,MMLU-Pro,DeepSeek Pro,binary_accuracy,600
+U18,MMLU-Pro,Qwen3.7 Plus,binary_accuracy,600
+U19,MuSR,Claude Sonnet 4.6,binary_accuracy,300
+U20,MuSR,DeepSeek Pro,binary_accuracy,300
+U21,MuSR,Qwen3.7 Plus,binary_accuracy,300
+U22,MathVista,Gemini 2.5 Pro,binary_accuracy,200
+U23,MathVista,Qwen3.7 Plus,binary_accuracy,200
+U24,MMMU,Gemini 2.5 Pro,binary_accuracy,200
+U25,MMMU,Qwen3.7 Plus,binary_accuracy,200
